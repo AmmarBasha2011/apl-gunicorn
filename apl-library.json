@@ -1,0 +1,20 @@
+{
+  "name": "gunicorn",
+  "package": "gunicorn",
+  "version": "1.0.0",
+  "title": "مكتبة gunicorn — خادم WSGI للإنتاج للغة APL",
+  "description": "خادم WSGI للإنتاج. كلمات عربية للغة APL تلف حزمة gunicorn.",
+  "entry": "gunicorn_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gunicorn"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gunicorn"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gunicorn"
+}
