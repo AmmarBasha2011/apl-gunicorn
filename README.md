@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة gunicorn للغة APL
 
 خادم WSGI للإنتاج. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gunicorn`.
